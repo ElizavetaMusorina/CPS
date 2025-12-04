@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CPS</title>
+    <link rel="stylesheet" href="src/global.css">
+    <link rel="Icon" type="png" href="src/images/icons/logo.svg">
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/swiper/swiper-bundle.min.css"
+    />
+</head>
+<body>
+    <div class="overlay"></div>
+    <menu class="sideMenu">
+        <ul class="sideMenu__head">
+            <div class="sideMenu__head--group">
+            <li class="header__navigation--link close-btn"><img src="src/images/icons/close.png"></li>
+            <li class="sideMenu__head--logo"><img src="src/images/icons/logo.svg"></li>
+            </div>
+            <li class="header__navigation--link"><img src="src/images/icons/search.png"></li>
+        </ul>
+        <div class="sideMenu__main">
+            <ul class="sideMenu__main--list">
+                <li class="sideMenu__main--list--chapter activeChapter"><div class="title__name--highlight"></div>Ремонт техники</li>
+                <li class="sideMenu__main--list--chapter">Услуги и сервисы</li>
+                <li class="sideMenu__main--list--chapter">Корпоративным клиентам</li>
+                <li class="sideMenu__main--list--chapter">Продавцам техники</li>
+                <li class="sideMenu__main--list--chapter">Партнерам</li>
+                <li class="sideMenu__main--list--chapter">Производителям</li>
+                <li class="sideMenu__main--list--chapter">Наши сервисные центры</li>
+                <li class="sideMenu__main--list--chapter">Контакты</li>
+            </ul>
+            <ul class="sideMenu__main--connect">
+                <li class="sideMenu__main--connect--icon header__navigation--link"><img src="src/images/icons/phone.png"></li>
+                <li class="sideMenu__main--connect--icon header__navigation--link"><img src="src/images/icons/message.png"></li>
+                <li class="sideMenu__main--connect--icon header__navigation--link"><img src="src/images/icons/user.png"></li>
+            </ul>
+            <div class="sideMenu__main--contacts">
+                <p class="sideMenu__main--contacts--mail">mail@cps.com</p>
+                <h1 class="sideMenu__main--contacts--phone">8 800 890 8900</h1>
+                <div class="sideMenu__main--contacts--language">
+                    <p class="sideMenu__main--contacts--language--name active">RU</p>
+                    <p class="sideMenu__main--contacts--language--name">EN</p>
+                    <p class="sideMenu__main--contacts--language--name">CH</p>
+                </div>
+            </div>
+        </div>
+    </menu>
+
+    
+    <menu class="sideMenu feedbackMenu sideMenu--right">
+        <div class="sideMenu__head">
+            <li class="header__navigation--link close-btn"><img src="src/images/icons/close.png"></li>
+        </div>
+        <div class="sideMenu__main">
+            <div class="sideMenu__main--title"><div class="title__name--highlight sideMenu__main--title"></div><h1 class="title__name--services">Обратная связь</h1></div>
+            <div class="sideMenu__main--inputs">
+                <div class="sideMenu__main--inputs--window">
+                    <input type="text" name="username" placeholder="Имя" required>
+                </div>
+                <div class="sideMenu__main--inputs--window">
+                    <input type="tel" name="tel" placeholder="Телефон" required>
+                </div>
+                <div class="sideMenu__main--inputs--window">
+                    <input type="email" name="email" placeholder="Электронная почта" required>
+                </div>
+                <div class="sideMenu__main--inputs--window">
+                    <textarea id="message" name="message" placeholder="Ваше сообщение" required></textarea>
+                </div>
+                <p class="sideMenu__main--inputs--text">Нажимая “отправить”, вы даете согласие на <span class="sideMenu__main--inputs--text--pink">обработку персональных данных</span> и соглашаетесь с нашей <span class="sideMenu__main--inputs--text--pink">политикой конфиденциальности</span></p>
+            </div>
+            <div class="sideMenu__main--button"><button class="send" type="submit">ОТПРАВИТЬ<img src="src/images/icons/dropdown.svg"></button></div>
+        </div> 
+    </menu>
+
+
+    <menu class="sideMenu callMenu sideMenu--right">
+        <div class="sideMenu__head">
+            <li class="header__navigation--link close-btn"><img src="src/images/icons/close.png"></li>
+        </div>
+        <div class="sideMenu__main">
+            <div class="sideMenu__main--title"><div class="title__name--highlight"></div><h1 class="title__name--services">Заказать звонок</h1></div>
+            <div class="sideMenu__main--inputs">
+                <div class="sideMenu__main--inputs--window">
+                    <input type="tel" name="tel" placeholder="Телефон" required>
+                </div>
+                <p class="sideMenu__main--inputs--text">Нажимая “отправить”, вы даете согласие на <span class="sideMenu__main--inputs--text--pink">обработку персональных данных</span> и соглашаетесь с нашей <span class="sideMenu__main--inputs--text--pink">политикой конфиденциальности</span></p>
+            </div>
+            <div class="sideMenu__main--button"><button class="send" type="submit">ОТПРАВИТЬ<img src="src/images/icons/dropdown.svg"></button></div>
+        </div> 
+    </menu>
+
+
+    <header class="header">
+        <ul class="header__navigation">
+            <li class="header__navigation--link burger"><img src="src/images/icons/burger.svg"></li>
+            <li class="header__navigation--divider--hidden"></li>
+            <li class="header__navigation--logo"><img src="src/images/icons/logo.svg"></li>
+        </ul>
+        <ul class="header__navigation--right-side">
+            <li class="header__navigation--link--hidden"><img src="src/images/icons/phone.png"></li>
+            <li class="header__navigation--link--hidden"><img src="src/images/icons/message.png"></li>
+            <li class="header__navigation--link--hidden"><img src="src/images/icons/user.png"></li>
+            <li class="header__navigation--divider"></li>
+            <li class="header__navigation--link call"><img src="src/images/icons/repair.svg"></li>
+            <li class="header__navigation--link feedback"><img src="src/images/icons/checkstatus.svg"></li>
+        </ul>
+    </header>
+    
+
+    <main>
+        <div class="title">
+            <div class="title__name">
+                <div class="title__name--highlight"></div><h1 class="title__name--services">Услуги и сервисы</h1>
+            </div>
+            <div class="title__buttons">
+                <div class="title__buttons--window call"><p class="title__buttons--window--text">Оставить заявку</p>
+                    <li class="header__navigation--link title__buttons--window"><img src="src/images/icons/repair.svg"></li>
+                </div>
+                <div class="title__buttons--window feedback"><p class="title__buttons--window--text">Статус ремонта</p>
+                    <li class="header__navigation--link title__buttons--window"><img src="src/images/icons/checkstatus.svg"></li>
+                </div>
+            </div>
+        </div>
+        <div class="slideMenu">
+            <button class="slideMenu__button"><div class="slideMenu__button--active">Ремонтируемые устройства</div></button>
+            <button class="slideMenu__button">Дополнительные услуги</button>
+            <button class="slideMenu__button">Цены на услуги</button>
+            <button class="slideMenu__button">Адреса сервисных центров</button>
+            <button class="slideMenu__button">Специальные цены</button>
+            <button class="slideMenu__button">Отзывы</button>
+        </div>
+        <section class="firstBlock">
+            <div>
+                <p class="firstBlock__text">Мы являемся авторизованным сервисным центром по ремонту техники Dell. Только у нас вы можете отремонтировать свой ноутбук Dell с официальной гарантией производителя.</p>
+                <p class="firstBlock__text--hidden">Мы успешно работаем с 1992 года и заслужили репутацию надёжного партнера. <p class="hideThis">Мы гордимся тем, что к нам обращаются по рекомендациям и, в свою очередь, советуют нас родным и близким.</p></p>
+                <p class="firstBlock__text--all">Наш многолетний опыт — это гарантия того, что диагностика будет точной, а ремонт — качественным. Мы ценим ваше время и доверие, поэтому предлагаем честные цены и прозрачные условия. Приходите в сервис, где о вашей технике позаботятся с душой и профессионализмом.</p>
+                <div class="firstBlock__more"><img src="src/images/icons/more.png" class="firstBlock__more--pic">
+                    <h2 class="firstBlock__more--name">Читать далее</h2>
+                </div>
+            </div>
+            <div>
+                <img src="src/images/icons/cps.png" class="firstBlock__image">
+            </div>
+        </section>
+        <section class="brands">
+            <div class="heading">
+                <p class="heading__text">РЕМОНТ ТЕХНИКИ РАЗЛИЧНЫХ БРЕНДОВ</p>
+            </div>
+            <div class="swiper">
+            <div class="brands__cats swiper-wrapper">
+                <div class="swiper-slide">
+                <div class="brands__cats--brand">
+                    <img src="src/images/brands/lenovo.png" class="brands__cats--brand--logo">
+                    <button class="round__btn"><img src="src/images/icons/dropdown.png" class="brands__cats--btn--icon"></button>
+                </div>
+                </div>
+                <div class="swiper-slide">
+                <div class="brands__cats--brand">
+                    <img src="src/images/brands/samsung.png" class="brands__cats--brand--logo">
+                    <button class="round__btn"><img src="src/images/icons/dropdown.png" class="brands__cats--brand--btn--icon"></button>
+                </div>
+                </div>
+                <div class="swiper-slide">
+                <div class="brands__cats--brand">
+                    <img src="src/images/brands/apple.png" class="brands__cats--brand--logo" style="max-height: 40px;">
+                    <button class="round__btn"><img src="src/images/icons/dropdown.png" class="brands__cats--brand--btn--icon"></button>
+                </div>
+                </div>
+                <div class="swiper-slide">
+                <div class="brands__cats--brand">
+                    <img src="src/images/brands/viewsonic.png" class="brands__cats--brand--logo">
+                    <button class="round__btn"><img src="src/images/icons/dropdown.png" class="brands__cats--brand--btn--icon"></button>
+                </div>
+                </div>
+                <div class="swiper-slide">
+                <div class="brands__cats--brand">
+                    <img src="src/images/brands/bosch.png" class="brands__cats--brand--logo">
+                    <button class="round__btn"><img src="src/images/icons/dropdown.png" class="brands__cats--brand--btn--icon"></button>
+                </div>
+                </div>
+                <div class="swiper-slide">
+                <div class="brands__cats--brand">
+                    <img src="src/images/brands/hp.png" class="brands__cats--brand--logo">
+                    <button class="round__btn"><img src="src/images/icons/dropdown.png" class="brands__cats--brand--btn--icon"></button>
+                </div>
+                </div>
+                <div class="swiper-slide hidden-slide open-desktop">
+                <div class="brands__cats--brand">
+                    <img src="src/images/brands/acer.png" class="brands__cats--brand--logo">
+                    <button class="round__btn"><img src="src/images/icons/dropdown.png" class="brands__cats--brand--btn--icon"></button>
+                </div>
+                </div>
+                <div class="swiper-slide hidden-slide open-desktop">
+                <div class="brands__cats--brand">
+                    <img src="src/images/brands/sony.svg" class="brands__cats--brand--logo">
+                    <button class="round__btn"><img src="src/images/icons/dropdown.png" class="brands__cats--brand--btn--icon"></button>
+                </div>
+                </div>
+                <div class="swiper-slide hidden-slide">
+                <div class="brands__cats--brand">
+                    <img src="src/images/brands/ardor.webp" class="brands__cats--brand--logo" style="max-height: 40px;">
+                    <button class="round__btn"><img src="src/images/icons/dropdown.png" class="brands__cats--brand--btn--icon"></button>
+                </div>
+                </div>
+                <div class="swiper-slide hidden-slide">
+                <div class="brands__cats--brand">
+                    <img src="src/images/brands/dexp.webp" class="brands__cats--brand--logo">
+                    <button class="round__btn"><img src="src/images/icons/dropdown.png" class="brands__cats--brand--btn--icon"></button>
+                </div>
+                </div>
+                <div class="swiper-slide hidden-slide">
+                <div class="brands__cats--brand">
+                    <img src="src/images/brands/mi.webp" class="brands__cats--brand--logo" style="max-height: 40px;">
+                    <button class="round__btn"><img src="src/images/icons/dropdown.png" class="brands__cats--brand--btn--icon"></button>
+                </div>
+                </div>
+                <div class="swiper-slide hidden-slide">
+                <div class="brands__cats--brand">
+                    <img src="src/images/brands/asus.webp" class="brands__cats--brand--logo" style="max-height: 40px;">
+                    <button class="round__btn"><img src="src/images/icons/dropdown.png" class="brands__cats--brand--btn--icon"></button>
+                </div>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+            </div>
+            <div class="more more-brands">
+                <img src="src/images/icons/more.png" class="more__pic">
+                <h2 class="more__name">Показать все</h2>
+            </div>
+        </section>
+        
+        <section class="equipment">
+            <div class="heading">
+                <p class="heading__text">РЕМОНТ РАЗЛИЧНЫХ ВИДОВ ТЕХНИКИ</p>
+            </div>
+            <div class="swiper">
+            <div class="equipment__cats swiper-wrapper">
+                <div class="swiper-slide">
+                <div class="equipment__cats--name">
+                    <h3 class="equipment__cats--name--text">Ремонт ноутбуков</h3>
+                    <button class="round__btn equipment__btn"><img src="src/images/icons/dropdown.png"></button>
+                </div>
+                </div>
+                <div class="swiper-slide">
+                <div class="equipment__cats--name">
+                    <h3 class="equipment__cats--name--text">Ремонт планшетов</h3>
+                    <button class="round__btn equipment__btn"><img src="src/images/icons/dropdown.png"></button>
+                </div>
+                </div>
+                <div class="swiper-slide">
+                <div class="equipment__cats--name">
+                    <h3 class="equipment__cats--name--text">Ремонт ПК</h3>
+                    <button class="round__btn equipment__btn"><img src="src/images/icons/dropdown.png"></button>
+                </div>
+                </div>
+                <div class="swiper-slide hidden-slide open-desktop">
+                <div class="equipment__cats--name">
+                    <h3 class="equipment__cats--name--text">Ремонт мониторов</h3>
+                    <button class="round__btn equipment__btn"><img src="src/images/icons/dropdown.png"></button>
+                </div>
+                </div>
+                <div class="swiper-slide hidden-slide">
+                <div class="equipment__cats--name">
+                    <h3 class="equipment__cats--name--text">Ремонт периферии</h3>
+                    <button class="round__btn equipment__btn"><img src="src/images/icons/dropdown.png"></button>
+                </div>
+                </div>
+                <div class="swiper-slide hidden-slide">
+                <div class="equipment__cats--name">
+                    <h3 class="equipment__cats--name--text">Ремонт консолей</h3>
+                    <button class="round__btn equipment__btn"><img src="src/images/icons/dropdown.png"></button>
+                </div>
+                </div>
+                <div class="swiper-slide hidden-slide">
+                <div class="equipment__cats--name">
+                    <h3 class="equipment__cats--name--text">Ремонт принтеров</h3>
+                    <button class="round__btn equipment__btn"><img src="src/images/icons/dropdown.png"></button>
+                </div>
+                </div>
+                <div class="swiper-slide hidden-slide">
+                <div class="equipment__cats--name">
+                    <h3 class="equipment__cats--name--text">Ремонт SSD</h3>
+                    <button class="round__btn equipment__btn"><img src="src/images/icons/dropdown.png"></button>
+                </div>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div> 
+            </div>
+            <div class="more more-equipment">
+                <img src="src/images/icons/more.png" class="more__pic">
+                <h2 class="more__name">Показать все</h2>
+            </div>
+        </section>
+
+        <section class="prices">
+            <div class="heading">
+                <p class="heading__text">ЦЕНЫ НА УСЛУГИ</p>
+            </div>
+            <div class="swiper">
+            <div class="prices__cats swiper-wrapper">
+                <div class="swiper-slide">
+                <div class="prices__cats--name">
+                    <div class="prices__cats--name--group">
+                        <p class="prices__cats--name--group--text">Ремонтные услуги</p>
+                        <h3 class="prices__cats--name--group--maintext">Тестирование с выдачей<br>технического заключения</h3>
+                    </div>
+                    <div class="prices__cats--name--group">
+                        <p class="prices__cats--name--group--text">Цена</p>
+                        <h3 class="prices__cats--name--group--maintext">Бесплатно</h3>
+                    </div>
+                    <div class="prices__cats--name--group">
+                        <p class="prices__cats--name--group--text">Срок</p>
+                        <h3 class="prices__cats--name--group--maintext">30-120 мин<button class="send">ЗАКАЗАТЬ<img src="src/images/icons/dropdown.svg"></button></h3>
+                    </div>
+                </div>
+                </div>
+                <div class="swiper-slide">
+                <div class="prices__cats--name">
+                    <div class="prices__cats--name--group">
+                        <p class="prices__cats--name--group--text">Ремонтные услуги</p>
+                        <h3 class="prices__cats--name--group--maintext">Диагностика</h3>
+                    </div>
+                    <div class="prices__cats--name--group">
+                        <p class="prices__cats--name--group--text">Цена</p>
+                        <h3 class="prices__cats--name--group--maintext">Бесплатно</h3>
+                    </div>
+                    <div class="prices__cats--name--group">
+                        <p class="prices__cats--name--group--text">Срок</p>
+                        <h3 class="prices__cats--name--group--maintext">30-120 мин<button class="send">ЗАКАЗАТЬ<img src="src/images/icons/dropdown.svg"></button></h3>
+                    </div>
+                </div>
+                </div>
+                <div class="swiper-slide">
+                <div class="prices__cats--name">
+                    <div class="prices__cats--name--group">
+                        <p class="prices__cats--name--group--text">Ремонтные услуги</p>
+                        <h3 class="prices__cats--name--group--maintext">Замена дисплея</h3>
+                    </div>
+                    <div class="prices__cats--name--group">
+                        <p class="prices__cats--name--group--text">Цена</p>
+                        <h3 class="prices__cats--name--group--maintext">1000₽</h3>
+                    </div>
+                    <div class="prices__cats--name--group">
+                        <p class="prices__cats--name--group--text">Срок</p>
+                        <h3 class="prices__cats--name--group--maintext">30-120 мин<button class="send">ЗАКАЗАТЬ<img src="src/images/icons/dropdown.svg"></button></h3>
+                    </div>
+                </div>
+                </div>
+                <div class="swiper-slide">
+                <div class="prices__cats--name">
+                    <div class="prices__cats--name--group">
+                        <p class="prices__cats--name--group--text">Ремонтные услуги</p>
+                        <h3 class="prices__cats--name--group--maintext">Замена полифонического <br>динамика</h3>
+                    </div>
+                    <div class="prices__cats--name--group">
+                        <p class="prices__cats--name--group--text">Цена</p>
+                        <h3 class="prices__cats--name--group--maintext">1000₽</h3>
+                    </div>
+                    <div class="prices__cats--name--group">
+                        <p class="prices__cats--name--group--text">Срок</p>
+                        <h3 class="prices__cats--name--group--maintext">30-120 мин<button class="send">ЗАКАЗАТЬ<img src="src/images/icons/dropdown.svg"></button></h3>
+                    </div>
+                </div>
+                </div>
+                <div class="swiper-slide">
+                <div class="prices__cats--name">
+                    <div class="prices__cats--name--group">
+                        <p class="prices__cats--name--group--text">Ремонтные услуги</p>
+                        <h3 class="prices__cats--name--group--maintext">Замена программного <br>обеспечения</h3>
+                    </div>
+                    <div class="prices__cats--name--group">
+                        <p class="prices__cats--name--group--text">Цена</p>
+                        <h3 class="prices__cats--name--group--maintext">1000₽</h3>
+                    </div>
+                    <div class="prices__cats--name--group">
+                        <p class="prices__cats--name--group--text">Срок</p>
+                        <h3 class="prices__cats--name--group--maintext">30-120 мин<button class="send">ЗАКАЗАТЬ<img src="src/images/icons/dropdown.svg"></button></h3>
+                    </div>
+                </div>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div> 
+            </div>
+        </section>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Ремонтные услуги</th>
+                    <th>Цена</th>
+                    <th>Срок</th>
+                    <th></th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Диагностика</td>
+                    <td>Бесплатно</td>
+                    <td>30 мин</td>
+                    <td class="last-cell"><button class="send">ЗАКАЗАТЬ<img src="src/images/icons/dropdown.svg"></button></td>
+                </tr>
+                <tr>
+                    <td>Замена дисплея</td>
+                    <td>1000₽</td>
+                    <td>30-120 мин</td>
+                    <td class="last-cell"><button class="send">ЗАКАЗАТЬ<img src="src/images/icons/dropdown.svg"></button></td>
+                </tr>
+                <tr>
+                    <td>Замена полифонического динамика</td>
+                    <td>1000₽</td>
+                    <td>30-120 мин</td>
+                    <td class="last-cell"><button class="send">ЗАКАЗАТЬ<img src="src/images/icons/dropdown.svg"></button></td>
+                </tr>
+                <tr>
+                    <td>Тестирование с выдачей технического заключения</td>
+                    <td>1000₽</td>
+                    <td>30-120 мин</td>
+                    <td class="last-cell"><button class="send">ЗАКАЗАТЬ<img src="src/images/icons/dropdown.svg"></button></td>
+                </tr>
+                <tr>
+                    <td>Замена программного обеспечения</td>
+                    <td>1000₽</td>
+                    <td>30-120 мин</td>
+                    <td class="last-cell"><button class="send">ЗАКАЗАТЬ<img src="src/images/icons/dropdown.svg"></button></td>
+                </tr>
+            </tbody>
+            </table>
+        <div class="bottom">
+            <p class="bottom__text">Все цены указаны с учетом НДС. Стоимость ремонта указана на единичную услугу. Для получения коммерческого предложения на постоянное обслуживание, оставьте заявку.</p>
+            <h4 class="bottom__group">Получить коммерческое <br class="enter">предложение<img src="src/images/icons/dropdown.png" class="bottom__group--dropdown"></h4>
+        </div>
+    </main>
+
+    <footer>
+        <p class="p p-one">© 2019 CPS<br>Разработано командой Apesong</p>
+        <p class="p p-two">Политика конфиденциальности</p>
+        <p class="p p-three">Информация, размещенная на данной странице, не является публичной офертой</p>
+    </footer>
+
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+    <script>
+        const swiper = new Swiper(".swiper", {
+    slidesPerView: 'auto',
+    enabled: true,
+    pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+    },
+    breakpoints: {
+        320: {
+            enabled: true,
+        },
+        768: {
+            enabled: false, 
+        },
+        1440: {
+            enabled: false,
+        }
+    }
+});
+
+
+// меню
+const burgerButton = document.querySelector('.burger');
+const callButtons = document.querySelectorAll('.call');
+const feedbackButtons = document.querySelectorAll('.feedback');
+const closeButtons = document.querySelectorAll('.close-btn');
+const sideMenu = document.querySelector('.sideMenu:not(.sideMenu--right)');
+const callMenu = document.querySelector('.callMenu');
+const feedbackMenu = document.querySelector('.feedbackMenu');
+const overlay = document.querySelector('.overlay');
+
+function openMenu(menu) {
+    closeAllMenus();
+    menu.classList.add('open');
+    overlay.style.display = 'block';
+    setTimeout(() => overlay.classList.add('active'), 10);
+    if (window.innerWidth >= 1440) sideMenu.style.zIndex = '998';
+}
+
+function closeAllMenus() {
+    document.querySelectorAll('.sideMenu').forEach(menu => menu.classList.remove('open'));
+    overlay.classList.remove('active');
+    
+    if (window.innerWidth >= 1440) sideMenu.style.zIndex = '1000';
+    
+    setTimeout(() => {
+        if (!document.querySelector('.sideMenu.open')) overlay.style.display = 'none';
+    }, 300);
+}
+
+function toggleSideMenu() {
+    if (window.innerWidth < 1440) {
+        sideMenu.classList.contains('open') ? closeAllMenus() : openMenu(sideMenu);
+    }
+}
+
+function checkScreen() {
+    if (window.innerWidth >= 1440) {
+        sideMenu.classList.add('open');
+        overlay.style.display = 'none';
+        overlay.classList.remove('active');
+        callMenu.classList.remove('open');
+        feedbackMenu.classList.remove('open');
+    } else {
+        sideMenu.classList.remove('open');
+    }
+}
+
+burgerButton.addEventListener('click', toggleSideMenu);
+callButtons.forEach(button => button.addEventListener('click', () => openMenu(callMenu)));
+feedbackButtons.forEach(button => button.addEventListener('click', () => openMenu(feedbackMenu)));
+closeButtons.forEach(button => button.addEventListener('click', closeAllMenus));
+overlay.addEventListener('click', closeAllMenus);
+
+document.addEventListener('DOMContentLoaded', checkScreen);
+window.addEventListener('resize', checkScreen);
+
+// показ текста
+function setupToggle(button, elements, options = {}) {
+    const { expandedClass = 'expanded', showClass = 'show-all-text', nameSelector, picSelector, expandedText = 'Скрыть', collapsedText } = options;
+    
+    button.addEventListener('click', function() {
+        const isExpanded = button.classList.toggle(expandedClass);
+        const moreName = button.querySelector(nameSelector);
+        const morePic = button.querySelector(picSelector);
+        
+        elements.forEach(el => el.classList.toggle(showClass));
+        
+        if (moreName) moreName.textContent = isExpanded ? expandedText : collapsedText;
+        if (morePic) morePic.style.transform = isExpanded ? 'rotate(180deg)' : 'rotate(0deg)';
+    });
+}
+
+setupToggle(
+    document.querySelector('.firstBlock__more'),
+    [document.querySelector('.firstBlock__text--hidden'), document.querySelector('.hideThis'), document.querySelector('.firstBlock__text--all')],
+    { nameSelector: '.firstBlock__more--name', picSelector: '.firstBlock__more--pic', collapsedText: 'Читать далее' }
+);
+
+// бренды
+setupToggle(
+    document.querySelector('.more-brands'),
+    document.querySelectorAll('.brands .hidden-slide'),
+    { showClass: 'show-all-slides', nameSelector: '.more__name', picSelector: '.more__pic', collapsedText: 'Показать все' }
+);
+
+// техника
+setupToggle(
+    document.querySelector('.more-equipment'),
+    document.querySelectorAll('.equipment .hidden-slide'),
+    { showClass: 'show-all-slides', nameSelector: '.more__name', picSelector: '.more__pic', collapsedText: 'Показать все' }
+);
+
+document.querySelectorAll('.round__btn, .send').forEach(button => {
+    button.addEventListener('click', () => alert('Пока не работает'));
+});
+
+// язык
+document.querySelectorAll('.sideMenu__main--contacts--language--name').forEach(element => {
+    element.addEventListener('click', function() {
+        document.querySelectorAll('.sideMenu__main--contacts--language--name').forEach(el => el.classList.remove('active'));
+        this.classList.add('active');
+    });
+});
+
+// главы в меню
+document.querySelectorAll('.sideMenu__main--list--chapter').forEach(chapter => {
+    chapter.addEventListener('click', function() {
+        if (this.classList.contains('activeChapter')) return;
+        
+        document.querySelectorAll('.sideMenu__main--list--chapter').forEach(ch => {
+            ch.classList.remove('activeChapter');
+            ch.querySelector('.title__name--highlight')?.remove();
+        });
+        
+        this.classList.add('activeChapter');
+        const highlight = document.createElement('div');
+        highlight.className = 'title__name--highlight';
+        this.insertBefore(highlight, this.firstChild);
+    });
+});
+
+// кнопки в слайд меню
+const slideMenuButtons = document.querySelectorAll('.slideMenu__button');
+if (slideMenuButtons.length > 0) {
+    const firstButton = slideMenuButtons[0];
+    firstButton.innerHTML = `<div class="slideMenu__button--active">${firstButton.textContent}</div>`;
+    firstButton.classList.add('slideMenu__button--active');
+}
+
+slideMenuButtons.forEach(button => {
+    button.addEventListener('click', function() {
+        slideMenuButtons.forEach(btn => {
+            btn.classList.remove('slideMenu__button--active');
+            const activeDiv = btn.querySelector('.slideMenu__button--active');
+            if (activeDiv) btn.innerHTML = activeDiv.textContent;
+        });
+        
+        this.classList.add('slideMenu__button--active');
+        this.innerHTML = `<div class="slideMenu__button--active">${this.textContent}</div>`;
+    });
+});
+    </script>
+</body>
+</html>
